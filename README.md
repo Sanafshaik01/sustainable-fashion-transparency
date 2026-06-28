@@ -42,8 +42,8 @@ This project was built using a multi-tool AI-assisted workflow:
 |---|---|
 | ChatGPT Advanced Data Analysis | Rapid EDA, distribution visualization, initial pattern identification |
 | Claude.ai | Business hypothesis generation, analytical interpretation, recommendation framework |
-| Power BI | Interactive dashboard — 3 pages, KPI cards, treemap, decomposition tree |
-| Looker Studio | Cross-platform dashboard — scorecards, bar chart, dropdown filter |
+| Power BI | Interactive dashboard: 3 pages, KPI cards, treemap, decomposition tree |
+| Looker Studio | Cross-platform dashboard: scorecards, bar chart, dropdown filter |
 
 All AI outputs were critically reviewed, independently validated, and rewritten where necessary. The analyst owned all final conclusions and recommendations.
 
